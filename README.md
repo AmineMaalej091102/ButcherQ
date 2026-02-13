@@ -29,5 +29,3 @@ ButcherQ is a high-accessibility Flutter application designed to solve the "morn
 * **Framework:** Flutter (v3.10.8+)
 * **Language:** Dart
 * **UI Design:** Material 3 (Customized for high contrast and low digital literacy).
-
----
